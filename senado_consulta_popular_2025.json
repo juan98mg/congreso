@@ -1,0 +1,947 @@
+[
+ {
+  "id": "sen-001",
+  "nombre": "Fabio Raúl Amín Saleme",
+  "partido": "Partido Liberal",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Fabio_Amin.jpg/250px-Fabio_Amin.jpg",
+  "wiki": "Fabio Amín"
+ },
+ {
+  "id": "sen-002",
+  "nombre": "Wilson Neber Arias Castillo",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Wilson_Arias_2025.jpg/250px-Wilson_Arias_2025.jpg",
+  "wiki": "Wilson Arias"
+ },
+ {
+  "id": "sen-003",
+  "nombre": "Inti Asprilla Reyes",
+  "partido": "Alianza Verde",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Inti_Raul_Asprilla.jpg/250px-Inti_Raul_Asprilla.jpg",
+  "wiki": "Inti Asprilla"
+ },
+ {
+  "id": "sen-004",
+  "nombre": "Aida Yolanda Avella Esquivel",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Aida_Avella_2.jpg/250px-Aida_Avella_2.jpg",
+  "wiki": "Aída Avella"
+ },
+ {
+  "id": "sen-005",
+  "nombre": "Ariel Fernando Ávila Martínez",
+  "partido": "Alianza Verde",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ariel_%C3%81vila.jpg/250px-Ariel_%C3%81vila.jpg",
+  "wiki": "Ariel Ávila"
+ },
+ {
+  "id": "sen-006",
+  "nombre": "Carlos Alberto Benavides Mora",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Carlos_Alberto_Benavides.jpg/250px-Carlos_Alberto_Benavides.jpg",
+  "wiki": "Carlos Alberto Benavides Mora"
+ },
+ {
+  "id": "sen-007",
+  "nombre": "Jhon Moisés Besaile Fayad",
+  "partido": "Partido de la U",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-008",
+  "nombre": "Jairo Alberto Castellanos Serrano",
+  "partido": "En Marcha",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-009",
+  "nombre": "Julio Elías Chagüi Flórez",
+  "partido": "Partido de la U",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-010",
+  "nombre": "Antonio José Correa Jiménez",
+  "partido": "Partido de la U",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": "Antonio Correa Jiménez"
+ },
+ {
+  "id": "sen-011",
+  "nombre": "Imelda Daza Cotes",
+  "partido": "Comunes",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Imelda_Daza.jpg/250px-Imelda_Daza.jpg",
+  "wiki": "Imelda Daza"
+ },
+ {
+  "id": "sen-012",
+  "nombre": "Robert Daza Guevara",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-013",
+  "nombre": "Edwing Fabián Díaz Plata",
+  "partido": "Alianza Verde",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-014",
+  "nombre": "Jaime Enrique Durán Barrera",
+  "partido": "Partido Liberal",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jaime_Dur%C3%A1n_Barrera.jpg/250px-Jaime_Dur%C3%A1n_Barrera.jpg",
+  "wiki": "Jaime Durán Barrera"
+ },
+ {
+  "id": "sen-015",
+  "nombre": "Juan Diego Echavarría Sánchez",
+  "partido": "Partido Liberal",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-016",
+  "nombre": "Guido Echeverri Piedrahíta",
+  "partido": "En Marcha",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-017",
+  "nombre": "Julio Alberto Elías Vidal",
+  "partido": "Partido de la U",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-018",
+  "nombre": "Ana Carolina Espitia Jerez",
+  "partido": "Alianza Verde",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-019",
+  "nombre": "Julio César Estrada Cordero",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-020",
+  "nombre": "Álex Xavier Flórez Hernández",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Senador_Alex_Florez.jpg/250px-Senador_Alex_Florez.jpg",
+  "wiki": "Alex Flórez"
+ },
+ {
+  "id": "sen-021",
+  "nombre": "Pedro Hernando Flórez Porras",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-022",
+  "nombre": "Gloria Inés Flórez Schneider",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gloria_Fl%C3%B3rez_2024.jpg/250px-Gloria_Fl%C3%B3rez_2024.jpg",
+  "wiki": "Gloria Flórez"
+ },
+ {
+  "id": "sen-023",
+  "nombre": "Laura Ester Fortich Sánchez",
+  "partido": "Partido Liberal",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-024",
+  "nombre": "Julián Gallo Cubillos",
+  "partido": "Comunes",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-025",
+  "nombre": "José Alfredo Gnecco Zuleta",
+  "partido": "Partido de la U",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Jose_Alfredo_Gnecco.jpg/250px-Jose_Alfredo_Gnecco.jpg",
+  "wiki": "José Alfredo Gnecco Zuleta"
+ },
+ {
+  "id": "sen-026",
+  "nombre": "Yuly Esmeralda Hernández Silva",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-027",
+  "nombre": "Sandra Yaneth Jaimes Cruz",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-028",
+  "nombre": "Clara Eugenia López Obregón",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Clara_Lopez_O.jpg/250px-Clara_Lopez_O.jpg",
+  "wiki": "Clara López"
+ },
+ {
+  "id": "sen-029",
+  "nombre": "Gustavo Adolfo Moreno Hurtado",
+  "partido": "En Marcha",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-030",
+  "nombre": "Fredy León Muñoz Lopera",
+  "partido": "Alianza Verde",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Leon_Mu%C3%B1oz.jpg/250px-Leon_Mu%C3%B1oz.jpg",
+  "wiki": "León Fredy Muñoz Lopera"
+ },
+ {
+  "id": "sen-031",
+  "nombre": "José David Name Cardozo",
+  "partido": "Partido de la U",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Jose-David-Name.png",
+  "wiki": "José David Name"
+ },
+ {
+  "id": "sen-032",
+  "nombre": "Andrea Padilla Villarraga",
+  "partido": "Alianza Verde",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-033",
+  "nombre": "Claudia María Pérez Giraldo",
+  "partido": "Partido Liberal",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-034",
+  "nombre": "Catalina del Socorro Pérez Pérez",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-035",
+  "nombre": "María José Pizarro Rodríguez",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Maria_Jose_Pizarro_Senadora.jpg/250px-Maria_Jose_Pizarro_Senadora.jpg",
+  "wiki": "María José Pizarro"
+ },
+ {
+  "id": "sen-036",
+  "nombre": "Aída Marina Quilcué Vivas",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/AIDA_QUILCUE26.jpg/250px-AIDA_QUILCUE26.jpg",
+  "wiki": "Aída Quilcué"
+ },
+ {
+  "id": "sen-037",
+  "nombre": "Jael Quiroga Carrillo",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-038",
+  "nombre": "Sandra Ramírez Lobo Silva",
+  "partido": "Comunes",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sandra_Lobo.jpg/250px-Sandra_Lobo.jpg",
+  "wiki": "Sandra Ramírez"
+ },
+ {
+  "id": "sen-039",
+  "nombre": "Omar de Jesús Restrepo Correa",
+  "partido": "Comunes",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-040",
+  "nombre": "Paulino Riascos Riascos",
+  "partido": "ADA",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Senador_de_la_Rep%C3%BAblica_de_Colombia.jpg/250px-Senador_de_la_Rep%C3%BAblica_de_Colombia.jpg",
+  "wiki": "Paulino Riascos Riascos"
+ },
+ {
+  "id": "sen-041",
+  "nombre": "John Jairo Roldán Avendaño",
+  "partido": "Partido Liberal",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-042",
+  "nombre": "Ferney Silva Idrobo",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-043",
+  "nombre": "Pablo Catatumbo Torres Victoria",
+  "partido": "Comunes",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Pablo_Catatumbo_FARC.jpg/250px-Pablo_Catatumbo_FARC.jpg",
+  "wiki": "Pablo Catatumbo"
+ },
+ {
+  "id": "sen-044",
+  "nombre": "Alejandro Alberto Vega Pérez",
+  "partido": "Partido Liberal",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-045",
+  "nombre": "Isabel Cristina Zuleta López",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Primera_l%C3%ADnea_Isabel_Zuleta.jpg/250px-Primera_l%C3%ADnea_Isabel_Zuleta.jpg",
+  "wiki": "Isabel Zuleta"
+ },
+ {
+  "id": "sen-046",
+  "nombre": "Iván Cepeda Castro",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "manual",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Iv%C3%A1n_Cepeda_Castro.jpg/250px-Iv%C3%A1n_Cepeda_Castro.jpg",
+  "wiki": "Iván Cepeda"
+ },
+ {
+  "id": "sen-047",
+  "nombre": "Sonia Shirley Bernal Sánchez",
+  "partido": "Pacto Histórico",
+  "voto": "SI",
+  "modo": "manual",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-048",
+  "nombre": "Esperanza Andrade Serrano",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-049",
+  "nombre": "Josué Alirio Barrera Rodríguez",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Alirio_BarreraR76.jpg/250px-Alirio_BarreraR76.jpg",
+  "wiki": "Josué Alirio Barrera"
+ },
+ {
+  "id": "sen-050",
+  "nombre": "Óscar Barreto Quiroga",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://upload.wikimedia.org/wikipedia/commons/9/93/%C3%93scar_barreto.jpg",
+  "wiki": "Óscar Barreto Quiroga"
+ },
+ {
+  "id": "sen-051",
+  "nombre": "Sor Berenice Bedoya Pérez",
+  "partido": "ASI",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-052",
+  "nombre": "Jorge Enrique Benedetti Martelo",
+  "partido": "Cambio Radical",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-053",
+  "nombre": "Liliana Esther Bitar Castilla",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Liliana_Bitar_Castilla.jpg/250px-Liliana_Bitar_Castilla.jpg",
+  "wiki": "Liliana Bitar Castilla"
+ },
+ {
+  "id": "sen-054",
+  "nombre": "Germán Alcides Blanco Álvarez",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": "Germán Blanco Álvarez"
+ },
+ {
+  "id": "sen-055",
+  "nombre": "Nadia Georgette Blel Scaff",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Nadia_Blel_en_Plenaria_Senado_Colombia.jpg/250px-Nadia_Blel_en_Plenaria_Senado_Colombia.jpg",
+  "wiki": "Nadia Blel"
+ },
+ {
+  "id": "sen-056",
+  "nombre": "María Fernanda Cabal Molina",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/MariaFdaCabal.jpg/250px-MariaFdaCabal.jpg",
+  "wiki": "María Fernanda Cabal"
+ },
+ {
+  "id": "sen-057",
+  "nombre": "Enrique Cabrales Baquero",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-058",
+  "nombre": "José Vicente Carreño Castro",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-059",
+  "nombre": "Efraín José Cepeda Sarabia",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Efrain_Cepeda.png/250px-Efrain_Cepeda.png",
+  "wiki": "Efraín Cepeda"
+ },
+ {
+  "id": "sen-060",
+  "nombre": "Alejandro Carlos Chacón Camargo",
+  "partido": "Partido Liberal",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": "Alejandro Carlos Chacón"
+ },
+ {
+  "id": "sen-061",
+  "nombre": "Alfredo Rafael Deluque Zuleta",
+  "partido": "Partido de la U",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-062",
+  "nombre": "Nicolás Albeiro Echeverry Alvarán",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-063",
+  "nombre": "Karina Espinosa Oliver",
+  "partido": "Partido Liberal",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": "Karina Espinosa"
+ },
+ {
+  "id": "sen-064",
+  "nombre": "Carlos Mario Farelo Daza",
+  "partido": "Cambio Radical",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-065",
+  "nombre": "Juan Pablo Gallo Maya",
+  "partido": "Partido Liberal",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2019_Juan_Pablo_Gallo.jpg/250px-2019_Juan_Pablo_Gallo.jpg",
+  "wiki": "Juan Pablo Gallo"
+ },
+ {
+  "id": "sen-066",
+  "nombre": "Juan Carlos Garcés Rojas",
+  "partido": "Partido de la U",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-067",
+  "nombre": "Ana Paola Agudelo García",
+  "partido": "MIRA",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Senator_Ana_Paola_Agudelo_2019.jpg/250px-Senator_Ana_Paola_Agudelo_2019.jpg",
+  "wiki": "Ana Paola Agudelo"
+ },
+ {
+  "id": "sen-068",
+  "nombre": "Juan Carlos García Gómez",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-069",
+  "nombre": "Lidio Arturo García Turbay",
+  "partido": "Partido Liberal",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Lidio_Garcia.jpg/250px-Lidio_Garcia.jpg",
+  "wiki": "Lidio García Turbay"
+ },
+ {
+  "id": "sen-070",
+  "nombre": "Óscar Mauricio Giraldo Hernández",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-071",
+  "nombre": "Mauricio Gómez Amín",
+  "partido": "Partido Liberal",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mauricio_gomez_amin.jpg/250px-Mauricio_gomez_amin.jpg",
+  "wiki": "Mauricio Gómez Amín"
+ },
+ {
+  "id": "sen-072",
+  "nombre": "Carlos Julio González Villa",
+  "partido": "Cambio Radical",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Carlos_Julio_Gonz%C3%A1lez.jpg/250px-Carlos_Julio_Gonz%C3%A1lez.jpg",
+  "wiki": "Carlos Julio González"
+ },
+ {
+  "id": "sen-073",
+  "nombre": "Carlos Eduardo Guevara Villabón",
+  "partido": "MIRA",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/GUEVARA.jpg/250px-GUEVARA.jpg",
+  "wiki": "Carlos Eduardo Guevara"
+ },
+ {
+  "id": "sen-074",
+  "nombre": "Honorio Miguel Henríquez Pinedo",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Honorio_Henriquez.jpg/250px-Honorio_Henriquez.jpg",
+  "wiki": "Honorio Henríquez"
+ },
+ {
+  "id": "sen-075",
+  "nombre": "Paola Andrea Holguín Moreno",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Consultora_en_temas_de_seguridad_y_justicia_%28cropped%29.jpg/250px-Consultora_en_temas_de_seguridad_y_justicia_%28cropped%29.jpg",
+  "wiki": "Paola Holguín"
+ },
+ {
+  "id": "sen-076",
+  "nombre": "Norma Hurtado Sánchez",
+  "partido": "Partido de la U",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Norma_Hurtado.jpg/250px-Norma_Hurtado.jpg",
+  "wiki": "Norma Hurtado Sánchez"
+ },
+ {
+  "id": "sen-077",
+  "nombre": "Carlos Abraham Jiménez López",
+  "partido": "Cambio Radical",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-078",
+  "nombre": "Juan Felipe Lemos Uribe",
+  "partido": "Partido de la U",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Juan_Felipe_Lemos.png/250px-Juan_Felipe_Lemos.png",
+  "wiki": "Juan Felipe Lemos"
+ },
+ {
+  "id": "sen-079",
+  "nombre": "Carlos Manuel Meisel Vergara",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-080",
+  "nombre": "Juan Samy Merheg Marún",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Samy_Merheg.jpg/250px-Samy_Merheg.jpg",
+  "wiki": "Juan Samy Merheg"
+ },
+ {
+  "id": "sen-081",
+  "nombre": "Carlos Fernando Motoa Solarte",
+  "partido": "Cambio Radical",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Carlos_Fernando_Motoa.jpg/250px-Carlos_Fernando_Motoa.jpg",
+  "wiki": "Carlos Fernando Motoa"
+ },
+ {
+  "id": "sen-082",
+  "nombre": "José Luis Pérez Oyuela",
+  "partido": "Cambio Radical",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-083",
+  "nombre": "Marcos Daniel Pineda García",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/MDPG.jpg/250px-MDPG.jpg",
+  "wiki": "Marcos Daniel Pineda"
+ },
+ {
+  "id": "sen-084",
+  "nombre": "Miguel Ángel Pinto Hernández",
+  "partido": "Partido Liberal",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/MiguelPinto.jpg/250px-MiguelPinto.jpg",
+  "wiki": "Miguel Ángel Pinto"
+ },
+ {
+  "id": "sen-085",
+  "nombre": "Jonathan Ferney Pulido Hernández",
+  "partido": "Alianza Verde",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-086",
+  "nombre": "Esteban Quintero Cardona",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-087",
+  "nombre": "Ciro Alejandro Ramírez Cortés",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ciro_Ramirez.jpg/250px-Ciro_Ramirez.jpg",
+  "wiki": "Ciro Alejandro Ramírez"
+ },
+ {
+  "id": "sen-088",
+  "nombre": "Beatriz Lorena Ríos Cuéllar",
+  "partido": "Colombia Justa Libres",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-089",
+  "nombre": "Yenny Rozo Zambrano",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-090",
+  "nombre": "Soledad Tamayo Tamayo",
+  "partido": "Partido Conservador",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Soledad_Tamayo.jpg/250px-Soledad_Tamayo.jpg",
+  "wiki": "Soledad Tamayo Tamayo"
+ },
+ {
+  "id": "sen-091",
+  "nombre": "Miguel Uribe Turbay",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Miguel_Uribe.jpg/250px-Miguel_Uribe.jpg",
+  "wiki": "Miguel Uribe Turbay"
+ },
+ {
+  "id": "sen-092",
+  "nombre": "Paloma Susana Valencia Laserna",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Discurso_Paloma_Valencia.jpg/250px-Discurso_Paloma_Valencia.jpg",
+  "wiki": "Paloma Valencia"
+ },
+ {
+  "id": "sen-093",
+  "nombre": "Manuel Antonio Virgüez Piraquive",
+  "partido": "MIRA",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Senador-Manuel-Virguez-%282%29.jpg/250px-Senador-Manuel-Virguez-%282%29.jpg",
+  "wiki": "Manuel Virgüez"
+ },
+ {
+  "id": "sen-094",
+  "nombre": "Antonio Luis Zabarain Guevara",
+  "partido": "Cambio Radical",
+  "voto": "NO",
+  "modo": "electrónico",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-095",
+  "nombre": "Edgar de Jesús Díaz Contreras",
+  "partido": "Cambio Radical",
+  "voto": "NO",
+  "modo": "manual",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-096",
+  "nombre": "Andrés Guerra Hoyos",
+  "partido": "Centro Democrático",
+  "voto": "NO",
+  "modo": "manual",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-097",
+  "nombre": "Ana María Castañeda",
+  "partido": "Cambio Radical",
+  "voto": "AUSENTE",
+  "modo": "",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ana_Maria_Castaneda.jpg/250px-Ana_Maria_Castaneda.jpg",
+  "wiki": "Ana María Castañeda"
+ },
+ {
+  "id": "sen-098",
+  "nombre": "Didier Lobo",
+  "partido": "Cambio Radical",
+  "voto": "AUSENTE",
+  "modo": "",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-099",
+  "nombre": "Temístocles Ortega",
+  "partido": "Cambio Radical",
+  "voto": "AUSENTE",
+  "modo": "",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Temistocles_Ortega_2018.jpg/250px-Temistocles_Ortega_2018.jpg",
+  "wiki": "Temístocles Ortega"
+ },
+ {
+  "id": "sen-100",
+  "nombre": "Angélica Lozano",
+  "partido": "Alianza Verde",
+  "voto": "AUSENTE",
+  "modo": "",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/AngelicaLozano2026.jpg/250px-AngelicaLozano2026.jpg",
+  "wiki": "Angélica Lozano"
+ },
+ {
+  "id": "sen-101",
+  "nombre": "Richard Humberto Fuelantala Delgado",
+  "partido": "AICO",
+  "voto": "AUSENTE",
+  "modo": "",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-102",
+  "nombre": "Carlos Andrés Trujillo",
+  "partido": "Partido Conservador",
+  "voto": "AUSENTE",
+  "modo": "",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/CATG_Alcalde_Itag%C3%BC%C3%AD.png/250px-CATG_Alcalde_Itag%C3%BC%C3%AD.png",
+  "wiki": "Carlos Andrés Trujillo"
+ },
+ {
+  "id": "sen-103",
+  "nombre": "Miguel Ángel Barreto",
+  "partido": "Partido Conservador",
+  "voto": "AUSENTE",
+  "modo": "",
+  "foto": null,
+  "wiki": "Miguel Ángel Barreto"
+ },
+ {
+  "id": "sen-104",
+  "nombre": "Diela Liliana Benavides",
+  "partido": "Partido Conservador",
+  "voto": "AUSENTE",
+  "modo": "",
+  "foto": null,
+  "wiki": null
+ },
+ {
+  "id": "sen-105",
+  "nombre": "Martha Isabel Peralta Epieyú",
+  "partido": "Pacto Histórico",
+  "voto": "AUSENTE",
+  "modo": "",
+  "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Martha_Peralta_Epiey%C3%BA_WIKI-159KB.png/250px-Martha_Peralta_Epiey%C3%BA_WIKI-159KB.png",
+  "wiki": "Martha Peralta Epieyú"
+ }
+]
